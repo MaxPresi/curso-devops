@@ -4,10 +4,10 @@ Bem vindo ao respositório! Este é um projeto de exemplo para demonstrar o uso 
 
 ## Tecnologias Usadas
 
--- Git
--- GitHub
--- Markdown
--- MobaXterm
+- Git
+- GitHub
+- Markdown
+- MobaXterm
 
 ## Estrutura do Projeto
 
